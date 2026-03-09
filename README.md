@@ -69,3 +69,5 @@ The API uses JWT (JSON Web Token) for authentication. To access protected routes
 - **Admin**: Full access to all endpoints
 - **Buyer**: Access to their own profile and auction-related endpoints
 - **Vendor**: Access to their own profile, product listings, and auction-related endpoints
+
+
